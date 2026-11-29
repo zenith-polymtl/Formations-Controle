@@ -1,5 +1,9 @@
 # Formation 2 : environnement de travail
 
+> [!NOTE]
+> **À quoi ça sert en compétition**
+> Le code de mission roule dans des conteneurs Docker, le même environnement sur vos portables, sur l'ordinateur de l'équipe et sur l'ordinateur embarqué du drone. Cette partie vous apprend à démarrer ce stack d'une seule commande `make`, comme dans les repos de compétition, et à vérifier que mavros voit le drone (`connected: true` dans `/mavros/state`).
+
 ## Objectifs de la formation
 
 À la fin de cette formation, vous serez capable de :

@@ -1,5 +1,9 @@
 # Formation 1 : premier drone, Mission Planner et Zenmav
 
+> [!NOTE]
+> **À quoi ça sert en compétition**
+> Mission Planner est la GCS de l'équipe : c'est là qu'on suit la télémétrie du drone, qu'on change son mode et ses paramètres, et qu'on fait tourner la simulation qui sert de banc d'essai à tout le parcours. Cette partie montre aussi qu'un script de mission ne fait qu'envoyer les mêmes messages MAVLink que les clics dans Mission Planner : c'est la base de toute mission autonome.
+
 ## Objectifs de la formation
 
 À la fin de cette formation, vous serez capable de :
