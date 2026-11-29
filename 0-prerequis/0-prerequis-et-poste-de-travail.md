@@ -1,5 +1,9 @@
 # Formation 0 : prérequis et poste de travail
 
+> [!NOTE]
+> **À quoi ça sert en compétition**
+> Le jour d'un essai, tout passe par un terminal : récupérer le code de l'équipe avec Git, pousser sa branche sur GitHub, ouvrir une session SSH sur l'ordinateur embarqué du drone, vérifier avec `ping` qu'une machine en voit une autre. Cette partie donne ce strict minimum, plus les classes Python sur lesquelles reposent Zenmav et toutes les nodes ROS 2.
+
 ## Avant de commencer
 
 **Le parcours.** Six modules, dans l'ordre ; chacun suppose les précédents.
