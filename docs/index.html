@@ -16,14 +16,14 @@
   --accent: #1b2027;
 
   --bases: #5b6470;
-  --drone: #1d5fa8;
-  --sol: #0b7a72;
-  --poste: #6a4bb0;
-  --mission: #c0490f;
-  --sim: #3b7a1c;
-  --reseau: #a3306f;
-  --embarque: #876010;
-  --tuning: #b3261e;
+  --drone: #0465af;
+  --sol: #067272;
+  --poste: #6e4da7;
+  --mission: #944f04;
+  --sim: #1e7729;
+  --reseau: #983c75;
+  --embarque: #736304;
+  --tuning: #a43a41;
   --vision: #6f7782;
 }
 * { box-sizing: border-box; }
@@ -284,6 +284,22 @@ footer p { margin: 2px 0; }
 @media print {
   .rendu, .filtres, .lex-tete input { display: none; }
 }
+
+/* Thème « suisse » (2026-12-04) : noir, blanc, gris ; la couleur seulement en barre à gauche */
+:root{--fond:#ffffff;--papier:#ffffff;--encre:#000000;--doux:#505050;--pale:#a0a0a0;--trait:#dcdcdc;
+ --drone:#0050ff;--sol:#00a88f;--poste:#8a3ffc;--mission:#ff6a00;--sim:#24a148;--reseau:#e5007d;--embarque:#d2a106;--tuning:#e3001b;--bases:#000000;--vision:#a0a0a0}
+body{font-family:"Helvetica Neue",Arial,"Segoe UI",sans-serif}
+h1{font-weight:800;letter-spacing:-.025em;font-size:34px}
+h2{font-weight:800;letter-spacing:-.01em}
+.tete{border-bottom-width:4px}
+.noeud{border:0;border-left:8px solid var(--c);border-radius:0;background:#f2f2f2;padding:8px 12px}
+.noeud h3{color:#000;font-weight:800;font-size:16px}
+.noeud.hors{background:#fff;border:1.5px dashed #a0a0a0;border-left:8px dashed #a0a0a0}
+.lien-trait{stroke:#000;stroke-width:1.2}
+.lien-label{fill:#000}
+.filtre{border:0;border-left:6px solid var(--c);background:#f2f2f2;border-radius:0;font-weight:600}
+.filtre[aria-pressed="true"]{background:#000;color:#fff}
+h2 .lettre{border-radius:0}
 </style>
 </head>
 <body>
